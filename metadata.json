@@ -1,0 +1,6 @@
+{
+  "name": "فريمكس",
+  "description": "منصة متكاملة لملحقات التصميم والمونتاج مع 10 أقسام متخصصة وتحديث مباشر للمحتوى ولوحة إدارة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
